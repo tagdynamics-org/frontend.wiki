@@ -23,3 +23,21 @@ The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag stat
 ![](http://matiasdahl.iki.fi/assets/2015/finding-related-amenity-tags-on-the-openstreetmap/osm-strong-crop.png)
 
 (Image from above blog post using data from the OpenStreetMap project as of 8/2015, © OpenStreetMap contributors. The OSM data is available under the ODbL. The codes for drawing this graph is linked from the blog post.)
+
+## Goals with tagdynamics.org
+
+The purpose of tagdynamics.org is to extend the analysis in the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
+Moreover, tagdynamics is also written as a dynamic webpage that can easily updated with new data. 
+
+Possible uses for this could be:
+
+ - The images above show relationships between various tags related to health care and eating. Understanding such groups is useful when maintaining tag usage guidelines. 
+ - Moreover, understanding how tags group together would be useful when designing mapping UIs. In particular, for mobile mapping it is not reasonable for users to reference the OSM-wiki. Instead the mapping tool's UI should ideally have reasonable hierarchical menus for selecting tags for a map element.
+ - Understanding tags group is also useful for map rendering and search. For example, if two tags mean almost the same thing, they might be rendered on a map with the same symbol. Similarly, if someone  searches for `restaurant`, valid hits could also include the other food related tags shown in the above graph.
+ - Automatic/Semi-automatic correction of typos/language errors. For example, if we know that most tags named [`amenity=trash_can`](https://taginfo.openstreetmap.org/tags/amenity=trash_can) have transitioned into [`amenity=waste_basket`](https://taginfo.openstreetmap.org/tags/amenity=waste_basket) we can semiautomatically search-replace and fix such tagging errors. Or even better, include such replacement rules into the mapping tools.
+
+Any comments/ideas (or contributions) are very welcome.
+
+
+
+
