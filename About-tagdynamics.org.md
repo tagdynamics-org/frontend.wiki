@@ -1,6 +1,4 @@
-# tagdynamics.org
-
-## Background on OpenStreetMap data
+### Background on OpenStreetMap data
 
 The raw data for [OpenStreetMap](https://openstreetmap.org) is a database containing three types of objects: nodes, ways, and relations.
 
@@ -14,7 +12,7 @@ The meaning of map elements are described using key-value **tags**. For example,
 
 All map elements on the OSM are **versioned** and **timestamped**. So each edit creates a new version of a map element with updated data. Similarly, objects are **deleted** by creating a new version with a visible flag set to false. Thus, any changes or deletes can be reverted.
 
-## Tags on the OpenStreetMap
+### Tags on the OpenStreetMap
 
 Tags like `{"amenity": "bench", "backrest": "yes"}` can be entered free-form and are not enforced by any standard or UI. The OSM wiki does list common tags and their intended use. For an example directory, see eg. [OSM-wiki](https://wiki.openstreetmap.org/wiki/Key:amenity). However, such documentation may not exist for all tags. Or it may be dated, incomplete or unclear when compared to how tags are actually used. 
 
@@ -24,7 +22,7 @@ The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag stat
 
 (Image from above blog post using data from the OpenStreetMap project as of 8/2015, © OpenStreetMap contributors. The OSM data is available under the ODbL. The codes for drawing this graph is linked from the blog post.)
 
-## Motivation for tagdynamics.org
+### Motivation for tagdynamics.org
 
 The purpose of tagdynamics.org is to extend the analysis in the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
 Moreover, tagdynamics is also written as a dynamic webpage that can easily updated with new data. 
