@@ -24,7 +24,7 @@ The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag stat
 
 (Image from above blog post using data from the OpenStreetMap project as of 8/2015, © OpenStreetMap contributors. The OSM data is available under the ODbL. The codes for drawing this graph is linked from the blog post.)
 
-## Goals with tagdynamics.org
+## Motivation for tagdynamics.org
 
 The purpose of tagdynamics.org is to extend the analysis in the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
 Moreover, tagdynamics is also written as a dynamic webpage that can easily updated with new data. 
