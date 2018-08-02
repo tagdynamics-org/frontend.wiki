@@ -34,13 +34,9 @@ Possible uses for this could be:
  - The images above show relationships between various tags related to health care and eating. Understanding such groups is useful when maintaining tag usage guidelines. 
  - Moreover, understanding how tags group together would be useful when designing mapping UIs. In particular, for mobile mapping it is not reasonable for users to reference the OSM-wiki. Instead the mapping tool's UI should ideally have reasonable hierarchical menus for selecting tags for a map element.
  - Understanding tag groups is also useful for map rendering and search. For example, if two tags mean almost the same thing, they might be rendered on a map with the same symbol. Similarly, if someone  searches for `restaurant`, valid hits could also include the other food related tags found in the above graph.
- - Automatic/Semi-automatic correction of typos/language errors. For example, if we know (see tagdynamics [page 1](http://tagdynamics.org/transitions?amenity=waste_bin) and
-[page 2](http://tagdynamics.org/transitions?amenity=waste_basket))that all [`amenity=waste_basket`](https://taginfo.openstreetmap.org/tags/amenity=waste_basket) tags have transitioned into [`amenity=waste_basket`](https://taginfo.openstreetmap.org/tags/amenity=waste_basket) tags we could semiautomatically search-replace and fix such tagging errors also in the future. Or, such replacement rules could even be included in the mapping tools.
+ - Automatic/Semi-automatic correction of typos/language errors. For example, if we know that (see this [tagdynamics page](http://tagdynamics.org/transitions?amenity=waste_basket)) that most [`amenity=waste_bin`](https://taginfo.openstreetmap.org/tags/amenity=waste_bin)-tags have transitioned into [`amenity=waste_basket`](https://taginfo.openstreetmap.org/tags/amenity=waste_basket)-tags we could semiautomatically search-replace and fix such tagging errors also in the future. Or, such replacement rules could even be included in the mapping tools.
 
 -----
 
 Any comments/ideas (or contributions) are very welcome.
-
-
-
 
