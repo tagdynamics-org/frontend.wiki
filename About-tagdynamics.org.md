@@ -2,7 +2,7 @@
 
 The raw data for [OpenStreetMap](https://openstreetmap.org) is a database containing three types of objects: nodes, ways, and relations.
 
-- A **node** (or a point) describes a (latitude, longitude)-point on the map. This can eg. be used to model a lampost.
+- A **node** (or a point) describes a (latitude, longitude)-point on the map. This can eg. be used to show the position of a lampost.
 
 - A **way** is a list of nodes forming a line or a closed polygon (area). Used eg. to model a road or a building outline.
 
@@ -16,16 +16,16 @@ All map elements on the OSM are **versioned** and **timestamped**. So each edit 
 
 Tags like `{"amenity": "bench", "backrest": "yes"}` can be entered free-form and are not enforced by any standard or UI. The OSM wiki does list common tags and their intended use. For an example directory, see eg. [OSM-wiki](https://wiki.openstreetmap.org/wiki/Key:amenity). However, such documentation may not exist for all tags. Or it may be dated, incomplete or unclear when compared to how tags are actually used. 
 
-The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag statistics based on the latest snapshot of OpenStreetMap. However, as demonstrated in my 12/2015 [blog post](http://matiasdahl.iki.fi/2015/finding-related-amenity-tags-on-the-openstreetmap), more refined analyses can be done if one use the full history of the OSM data. In this blog post I studied tag transitions among `amentiy` tags. For example, if an  `amenity=cafe`-tag is edited into an `amenity=bar`-tag this likely implies that there is some relation between the tags. By mining all the transitions in the OSM history one can find the most common tag transitions and draw graphs like this:
+The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag statistics based on the latest snapshot of OpenStreetMap. However, as demonstrated in my 12/2015 [blog post](http://matiasdahl.iki.fi/2015/finding-related-amenity-tags-on-the-openstreetmap), more refined analyses can be done if one use the full history of the OSM data. In this blog post I studied tag transitions among `amentiy` tags. For example, if an `amenity=cafe`-tag is edited into an `amenity=bar`-tag this likely implies that there is some relation between the tags. By mining all the transitions in the OSM history one can find the tag transitions that occur most commonly and draw graphs as shown below:
 
 ![](http://matiasdahl.iki.fi/assets/2015/finding-related-amenity-tags-on-the-openstreetmap/osm-strong-crop.png)
 
-(Image from above blog post using data from the OpenStreetMap project as of 8/2015, © OpenStreetMap contributors. The OSM data is available under the ODbL. The codes for drawing this graph is linked from the blog post.)
+(This image is from the blog post linked above, and this used data from the OSM project as of 8/2015, © OpenStreetMap contributors. The OSM data is available under the ODbL. Further details, and the codes for drawing the graph can be found from the blog post.)
 
 ### Motivation for tagdynamics.org
 
-The purpose of tagdynamics.org is to extend the analysis in the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
-Moreover, tagdynamics is also written as a dynamic webpage that can easily updated with new data. 
+The purpose of tagdynamics.org is to extend the analysis from the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
+Moreover, tagdynamics is also written so that it can easily be updated when new data dumps become available. 
 
 Possible uses for this could be:
 
@@ -38,3 +38,11 @@ Possible uses for this could be:
 
 Any comments/ideas (or contributions) are very welcome.
 
+### Related work
+
+ - [Taginfo](https://taginfo.openstreetmap.org/)
+ - [OSM analytics](http://osm-analytics.org/#/)
+
+### License
+
+Almost [all the codes](https://github.com/tagdynamics-org) for tagdynamics.org are released under the MIT license. I am currently investigating how to also release the [last component](https://github.com/tagdynamics-org/backend) (which is based on a CC0 licensed template) under the MIT license. 
