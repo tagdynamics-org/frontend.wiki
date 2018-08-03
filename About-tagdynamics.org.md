@@ -25,7 +25,7 @@ The [TagInfo](https://taginfo.openstreetmap.org/) website gives various tag stat
 ### Motivation for tagdynamics.org
 
 The purpose of tagdynamics.org is to extend the analysis from the above blog post to include all reasonable tags (and not just amenity tags). Currently the analysis include the following tags: `amenity, barrier, building, highway, landuse, leisure, man_made, natural, railway, shop, sport, surface, tourism.` 
-Moreover, tagdynamics is also written so that it can easily be updated when new data dumps become available. 
+These are all categorical tags in the sense that they describe what something is. For example, the list does not include any address tags (eg. like addr:housenumber). Even if there are over 1M map elements with house number 1, this criterion does not define a reasonable category of objects on the OSM like, say, map elements with building=greenhouse would do. Moreover, tagdynamics is also written so that it can easily be updated when new data dumps become available. 
 
 Possible uses for this could be:
 
@@ -42,6 +42,7 @@ Any comments/ideas (or contributions) are very welcome.
 
  - [Taginfo](https://taginfo.openstreetmap.org/)
  - [OSM analytics](http://osm-analytics.org/#/)
+ - [original blog post](http://matiasdahl.iki.fi/2015/finding-related-amenity-tags-on-the-openstreetmap)
 
 ### License
 
